@@ -33,22 +33,18 @@ flowchart LR
         B --> C1[Run Linter & Formatter]
         C1 --> C2[Run Unit Tests]
         C2 --> C3[Trivy Security Scanning]
-        C3 --> C4[SonarQube Static Code Analysis]
+        C2 --> C4[SonarQube Static Code Analysis]
     end
 
     subgraph CD["Continuous Deployment (CD)"]
-        C4 --> D1[Build Docker Image]
+        C3 --> D1[Build Docker Image]
+        C4 --> D1
         D1 --> D2[Push to Container Registry]
     end
 
-    C2 -->|Fail| E[Report Failure]
-    C3 -->|Fail| E
-    C4 -->|Fail| E
-    D1 -->|Fail| E
-    D2 -->|Fail| E
+    CI-->|Fail| E[PR Blocked]
+    CD-->|Fail| E
     
-    D2 -->|Success| F[Notify Success]
-    E --> G[PR Blocked]
-    F --> H[PR Approved & Merged]
-    H --> I[Deploy to Environment]
+    D2 -->|Success| F[PR Approved & Merged]
+    F --> H[Deploy to Environment]
 ```
