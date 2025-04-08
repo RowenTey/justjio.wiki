@@ -48,3 +48,11 @@ flowchart LR
     D2 -->|Success| F[PR Approved & Merged]
     F --> H[Deploy to Environment]
 ```
+
+## Useful References
+
+### Monitoring
+- https://medium.com/devbulls/prometheus-monitoring-with-golang-c0ec035a6e37
+
+### CI/CD
+- https://septio.medium.com/integrating-sonarqube-with-github-actions-automating-golang-code-quality-checks-76ee15a67bce
