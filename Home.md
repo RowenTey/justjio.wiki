@@ -31,13 +31,14 @@ flowchart LR
     
     subgraph CI["Continuous Integration (CI)"]
         B --> C1[Run Linter & Formatter]
-        C1 --> C2[Run Unit Tests]
-        C2 --> C3[Trivy Security Scanning]
-        C2 --> C4[SonarQube Static Code Analysis]
+        C1 --> C2[Build Go App]
+        C2 --> C3[Run Unit Tests]
+        C3 --> C4[Trivy Security Scanning]
+        C3 --> C5[SonarQube Static Code Analysis]
     end
 
     subgraph CD["Continuous Deployment (CD)"]
-        C3 --> D1[Build Docker Image]
+        C5 --> D1[Build Docker Image]
         C4 --> D1
         D1 --> D2[Push to Container Registry]
     end
