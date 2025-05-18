@@ -3,6 +3,8 @@ Instead of generate QR, url is better. or can do like "share via whatsapp, tele 
 "Update" feature to update event details, then notify room members
 poll feature
 host can see who viewed invitation, RSVP respond
+plus ones
+allow guest to invite mutuals
 
 additional feature:
 link with whatsapp/tele so that members can contact each other for emergency if someone if not replying in app?
