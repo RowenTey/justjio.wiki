@@ -1,4 +1,4 @@
-# JustJio`s Wiki 📚
+# Design Doc 📚
 > Documenting the design choices and fixes to encountered bugs.
 
 ## Architecture
