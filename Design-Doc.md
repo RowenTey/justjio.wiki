@@ -1,4 +1,4 @@
-# Design Doc 📚
+# Purpose 📚
 > Documenting the design choices and fixes to encountered bugs.
 
 ## Architecture
