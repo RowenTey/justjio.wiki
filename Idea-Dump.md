@@ -11,8 +11,10 @@ link with whatsapp/tele so that members can contact each other for emergency if 
 
 
 V2:
-public rooms
+public rooms (suggestions can be based on "near you" or "upcoming")
 improve bill splitting
 map API integration
 external media support
 scheduling assistant (low priority)
+
+
