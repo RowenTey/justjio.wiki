@@ -57,3 +57,6 @@ flowchart LR
 
 ### CI/CD
 - https://septio.medium.com/integrating-sonarqube-with-github-actions-automating-golang-code-quality-checks-76ee15a67bce
+
+### UI
+- https://www.figma.com/design/ivXgwh02fhguWQ1lMgcWJO/JustJio?node-id=0-1&p=f&t=nuT3KbUfK2SvlrWf-0
