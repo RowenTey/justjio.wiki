@@ -137,13 +137,55 @@ So that I can settle my debts and ensure I don’t leave any payments outstandin
 Feature: "To pay" list 
 Priority:  
 
-# Persona 4 - Event organizer (User)
+# Persona 4 - Private Room Host (User)
 ### User Story 1
-I am an invitee,  
-I want to see a list of people I still owe money to and the amount of money i owe,
-So that I can settle my debts and ensure I don’t leave any payments outstanding.
+I am a private room host,  
+I want to create private room,  
+So that I can invite specific people and ensure the event is exclusive and secure.
 
-Feature: "To pay" list 
+Feature: Create room with private/public selection  
+Priority:  
+
+### User Story 2
+I am a private room host,  
+I want to restrict room members from sharing the room with others,  
+So that I can maintain the exclusivity and privacy of the event.  
+
+Feature: Invite friend (Not available)
+Priority:  
+
+# Persona 5 - Public Room Host (User)
+### User Story 1
+I am a public room host,  
+I want to create private room,  
+So that I can open the event to a wider audience and encourage broad participation.
+
+Feature: Create room with private/public selection  
+Priority: 
+
+### User Story 2
+I am a public room host,  
+I want to allow room members to share the room with others,
+So that the event can reach a larger audience and encourage more participation.
+
+Feature: Invite friend  
+Priority:  
+
+# Persona 4 & 5 - Room Host in General (User)
+### User Story 1
+I am a room host,  
+I want to split bill,  
+So that those who covered expenses can be reimbursed fairly and efficiently.
+
+Feature: Split bill
+Priority:  
+
+### User Story 2
+I am a room host,  
+I want to edit my room details,  
+So that I can keep the event information accurate and up to date.
+
+Feature: Edit room
 Priority:  
 
 I am a
