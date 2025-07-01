@@ -52,7 +52,7 @@ I am a JustJio user,
 I want to view the list of friends I’ve added,   
 So that I can easily stay connected and interact with them through the app.
 
-Feature: Friend list 
+Feature: Friend list  
 Priority:  
 
 ### User Story 8
@@ -60,7 +60,7 @@ I am a JustJio user,
 I want to view the list of rooms I’m part of,  
 So that I can easily keep track of my ongoing or upcoming activities.
 
-Feature: Room list 
+Feature: Room list  
 Priority:  
 
 ### User Story 9
@@ -68,7 +68,7 @@ I am a JustJio user,
 I want to view my transaction history,  
 So that I can keep track of payments I’ve made and received for transparency and budgeting.
 
-Feature: Transaction history
+Feature: Transaction history  
 Priority:  
   
 # Persona 2 - Invitee (Non-user)
@@ -83,10 +83,10 @@ Priority:
 # Persona 3 - Invitee (User)
 ### User Story 1
 I am an invitee,  
-I want to view the list of rooms that I've been invited to,
+I want to view the list of rooms that I've been invited to,  
 So that I can easily keep track of upcoming events and decide which ones to join.
 
-Feature: Room invitation list
+Feature: Room invitation list  
 Priority:  
 
 ### User Story 2
@@ -110,7 +110,7 @@ I am an invitee,
 I want to know who else is in the room,    
 So that I can understand who I'm sharing the space with and feel more comfortable engaging.
 
-Feature: Member list in room  
+Feature: Member list in room   
 Priority:  
 
 ### User Story 5
@@ -118,23 +118,23 @@ I am an invitee,
 I want to create a bill I paid on behalf of the group,  
 So that I can get reimbursed without awkward follow-ups.
 
-Feature: Create bill function  
+Feature: Create bill function   
 Priority:  
 
 ### User Story 6
 I am an invitee,  
-I want to send reminders to those who haven’t repaid me,
+I want to send reminders to those who haven’t repaid me,  
 So that I can receive my reimbursement without needing to chase people manually or feel awkward.
 
-Feature: Bill notification function  
+Feature: Bill notification function   
 Priority:  
 
 ### User Story 7
 I am an invitee,  
-I want to see a list of people I still owe money to and the amount of money i owe,
+I want to see a list of people I still owe money to and the amount of money i owe,  
 So that I can settle my debts and ensure I don’t leave any payments outstanding.
 
-Feature: "To pay" list 
+Feature: "To pay" list  
 Priority:  
 
 # Persona 4 - Private Room Host (User)
@@ -148,16 +148,16 @@ Priority:
 
 ### User Story 2
 I am a private room host,  
-I want to restrict room members from sharing the room with others,  
+I want to restrict room members from sharing the room with others,   
 So that I can maintain the exclusivity and privacy of the event.  
 
-Feature: Invite friend (Not available)
+Feature: Invite friend (Not available)  
 Priority:  
 
 # Persona 5 - Public Room Host (User)
 ### User Story 1
 I am a public room host,  
-I want to create private room,  
+I want to create private room,   
 So that I can open the event to a wider audience and encourage broad participation.
 
 Feature: Create room with private/public selection  
@@ -165,7 +165,7 @@ Priority:
 
 ### User Story 2
 I am a public room host,  
-I want to allow room members to share the room with others,
+I want to allow room members to share the room with others,  
 So that the event can reach a larger audience and encourage more participation.
 
 Feature: Invite friend  
@@ -177,7 +177,7 @@ I am a room host,
 I want to split bill,  
 So that those who covered expenses can be reimbursed fairly and efficiently.
 
-Feature: Split bill
+Feature: Split bill  
 Priority:  
 
 ### User Story 2
@@ -185,7 +185,7 @@ I am a room host,
 I want to edit my room details,  
 So that I can keep the event information accurate and up to date.
 
-Feature: Edit room
+Feature: Edit room  
 Priority:  
 
 I am a
