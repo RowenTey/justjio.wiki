@@ -48,6 +48,13 @@ Feature: Search friend/add friend feature
 Priority:  
 
 # Persona 2 - Invitee (Non-user)
+### User Story 1
+I am an invitee,  
+I want to create an account,    
+So that i join the room I’ve been invited to.  
+
+Feature: Search friend/add friend feature
+Priority:  
 # Persona 3 - Invitee (User)
 # Persona 4 - Event organizer (User)
 
