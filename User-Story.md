@@ -46,6 +46,30 @@ So that i can build connections and easily join rooms with them in the future.
 
 Feature: Search friend/add friend feature  
 Priority:  
+
+### User Story 7
+I am a JustJio user,  
+I want to view the list of friends I’ve added,   
+So that I can easily stay connected and interact with them through the app.
+
+Feature: Friend list 
+Priority:  
+
+### User Story 8
+I am a JustJio user,  
+I want to view the list of rooms I’m part of,  
+So that I can easily keep track of my ongoing or upcoming activities.
+
+Feature: Room list 
+Priority:  
+
+### User Story 9
+I am a JustJio user,  
+I want to view my transaction history,  
+So that I can keep track of payments I’ve made and received for transparency and budgeting.
+
+Feature: Transaction history
+Priority:  
   
 # Persona 2 - Invitee (Non-user)
 ### User Story 1
@@ -54,6 +78,15 @@ I want to create an account,
 So that i join the room I’ve been invited to.  
 
 Feature: Sign up feature  
+Priority:  
+
+# Persona 3 - Invitee (User)
+### User Story 1
+I am an invitee,  
+I want to view the list of rooms that I've been invited to,
+So that I can easily keep track of upcoming events and decide which ones to join.
+
+Feature: Room invitation list
 Priority:  
 
 ### User Story 2
@@ -82,10 +115,10 @@ Priority:
 
 ### User Story 5
 I am an invitee,  
-I want to split a bill I paid on behalf of the group,  
+I want to create a bill I paid on behalf of the group,  
 So that I can get reimbursed without awkward follow-ups.
 
-Feature: Split bill function  
+Feature: Create bill function  
 Priority:  
 
 ### User Story 6
@@ -98,15 +131,20 @@ Priority:
 
 ### User Story 7
 I am an invitee,  
-I want to know the location of the event
-So that I can receive my reimbursement without needing to chase people manually or feel awkward.
+I want to see a list of people I still owe money to and the amount of money i owe,
+So that I can settle my debts and ensure I don’t leave any payments outstanding.
 
-Feature: Bill notification function  
+Feature: "To pay" list 
 Priority:  
 
-# Persona 3 - Invitee (User)
 # Persona 4 - Event organizer (User)
+### User Story 1
+I am an invitee,  
+I want to see a list of people I still owe money to and the amount of money i owe,
+So that I can settle my debts and ensure I don’t leave any payments outstanding.
 
+Feature: "To pay" list 
+Priority:  
 
 I am a
 I want to
