@@ -23,6 +23,30 @@ So that i can better understand the room's purpose, assess its credibility, and 
 Feature: Room display card  
 Priority:  
 
+### User Story 4
+I am a JustJio user,  
+I want to invite my friend to a room,  
+So that a have a companion.  
+
+Feature: Invite friend feature  
+Priority:  
+
+### User Story 5
+I am a JustJio user,  
+I want to chat with other members in the same room,    
+So that it's easier for us to communicate.  
+
+Feature: Chat
+Priority: 
+
+### User Story 6
+I am a JustJio user,  
+I want to add friends in the app,    
+So that i can build connections and easily join rooms with them in the future.
+
+Feature: Search friend/add friend feature
+Priority:  
+
 # Persona 2 - Invitee (Non-user)
 # Persona 3 - Invitee (User)
 # Persona 4 - Event organizer (User)
