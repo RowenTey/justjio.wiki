@@ -1,1 +1,1 @@
-Welcome to the justjio wiki!
+Welcome to JustJio's wiki!
