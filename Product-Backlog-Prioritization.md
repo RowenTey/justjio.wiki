@@ -1,11 +1,20 @@
-MosCow
+Framework Used: MosCow
 
-Must have  
-Could have  
-Should have  
-Wont have
-
-| Backlog Item | Must Have | Should Have | Could Have|  Wont Have  |
-|--------------|-----------|-----------|-------------|-------------|
-
-
+| Backlog Item           | Must Have | Should Have | Could Have|  Wont Have  |
+|------------------------|-----------|-----------|-------------|-------------|
+|Profile page            |           |           |             |             |
+|Room invitation page    |           |           |             |             |
+|Room list page          |           |           |             |             |
+|Create room page        |           |           |             |             |
+|Room page               |           |           |             |             |
+|Edit room page          |           |           |             |             |
+|Friend request page     |           |           |             |             |
+|Friend list page        |           |           |             |             |
+|Home page               |           |           |             |             |
+|Room page               |           |           |             |             |
+|Create bill page        |           |           |             |             |
+|Split bill page         |           |           |             |             |
+|Bill details feature    |           |           |             |             |
+|Transaction history page|           |           |             |             |
+|Invite friend feature   |           |           |             |             |
+|Chat page               |           |           |             |             |
