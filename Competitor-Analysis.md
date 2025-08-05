@@ -15,7 +15,7 @@
 
 
 
-Future feature for JustJio:  
+Possible Future feature for JustJio:  
 1. Room to have start date and end date  
 2. Media sharing  
 3. Polls and questionnaire   
